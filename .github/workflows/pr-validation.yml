@@ -57,8 +57,7 @@ jobs:
       - name: Style and online audit
         run: |
           set -euo pipefail
-          tap_root="$(brew --repository "$TAP_NAME")"
-          brew style --cask "$tap_root/Casks/fabre.rb"
+          brew style --cask "$CASK_REFERENCE"
           brew audit --cask --strict --online --tap="$TAP_NAME"
 
       - name: Fetch and install public archive
