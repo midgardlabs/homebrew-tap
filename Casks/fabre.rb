@@ -1,6 +1,6 @@
 cask "fabre" do
-  version "0.89.0"
-  sha256 "cff9be857e21e327dadcf6c00163787e3bf538731645e927262f378eb620222a"
+  version "0.90.0"
+  sha256 "86695a2f6bc754b4bafbae1381f1d65e6019429da88422e1a9376ac0ec302811"
 
   url "https://releases.fabre.app/v#{version}/fabre-v#{version}-macos-arm64.tar.gz"
   name "Fabre"
